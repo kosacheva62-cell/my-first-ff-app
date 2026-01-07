@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "389417690510",
+    "project_id": "zen-space-0ya6ry",
+    "storage_bucket": "zen-space-0ya6ry.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:389417690510:android:c1afa786b2033ca7b3b0df",
+        "android_client_info": {
+          "package_name": "com.mycompany.zenspace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk0vk4JvxWkXgmnJJqm4s5cynRjHISH88"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
